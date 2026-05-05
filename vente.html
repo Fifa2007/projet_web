@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des Ventes</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f7fa;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            gap: 20px;
+        }
+
+        /* Style unifié pour toutes les sections */
+        form {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            padding: 25px;
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            box-sizing: border-box;
+        }
+
+        fieldset {
+            border: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        legend {
+            color: #003087;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        label {
+            color: #003087;
+            font-weight: bold;
+            font-size: 0.85rem;
+            display: block;
+        }
+
+        input[type="search"],
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            padding: 10px;
+            background-color: #ffd602;
+            color: #003087;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 5px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #ffc220;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="action.php" method="post">
+        <label for="r1">Rechercher un client :</label>
+        <input type="search" name="r1" id="r1" placeholder="Nom du client...">
+        <input type="submit" name="r11" value="Rechercher">
+    </form>
+
+    <form action="action.php" method="post">
+        <label for="r2">Rechercher un article :</label>
+        <input type="search" name="r2" id="r2" placeholder="Nom de l'article...">
+        <input type="submit" name="r22" value="Rechercher">
+    </form>
+
+    <form action="action.php" method="post">
+        <fieldset>
+            <legend>Formulaire de vente</legend>
+            <label for="idclient">ID client</label>
+            <input type="number" name="idclient" id="idclient" required>
+            
+            <label for="idarticle">ID article</label>
+            <input type="number" name="idarticle" id="idarticle" required>
+            
+            <label for="quantite">Quantité:</label>
+            <input type="number" name="quantite" id="quantite" required>
+            
+            <label for="pu">Prix unitaire:</label>
+            <input type="number" name="pu" id="pu" required>
+            
+            <input type="submit" name="valider_vente" value="Enregistrer la vente">
+        </fieldset>
+    </form>
+
+</body>
+</html>

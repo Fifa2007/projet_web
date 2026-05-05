@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between; /* Pousse les logos aux extrémités */
+            padding: 10px 30px;
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .form-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-grow: 1;
+            padding: 20px;
+        }
+
+
+        fieldset {
+            border: none;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 10px 10px 20px #d1d9e6, -10px -10px 20px #ffffff;
+            text-align: center;
+            width: 300px;
+        }
+
+
+        input[type="email"], 
+        input[type="password"] {
+            display: block;
+            width: 90%;
+            padding: 15px;
+            margin: 20px auto;
+            border: none;
+            border-radius: 50px;
+            background: #f5f7fa; 
+            box-shadow: inset 6px 6px 10px #d1d9e6, inset -6px -6px 10px #ffffff;
+            outline: none;
+            text-align: center;
+        }
+
+
+        input[type="submit"] {
+            width: 95%;
+            padding: 15px;
+            border-radius: 50px;
+            border: none;
+            background: #f5f7fa;
+            color: #003087; 
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 6px 6px 10px #d1d9e6, -6px -6px 10px #ffffff;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:active {
+            box-shadow: inset 6px 6px 10px #d1d9e6, inset -6px -6px 10px #ffffff;
+        }
+
+
+        legend {
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        body {
+            background: #f5f7fa; 
+            margin: 0;
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+    </style>
+</head>
+<body >
+    <script>
+        
+    </script>
+    
+    <header>
+        <img src="logo_enam.png" style="width: 70px; " alt="Logo">
+        <h2 class="texte" style="color:#003087 ;">Trouvez, Commandez, Payez</h2>
+        <img src="Untitled .png" style="width: 90px; " alt="Logo">
+    </header>
+        
+   
+   <div class="form-container">
+    <form action="action.php" method="post" name="login">
+        <fieldset>
+            <legend style="color:#003087 ;">Se connecter </legend>
+            <label for="mail" style="color:#ffd602 ;">Email:</label>
+            <input type="email" name="mail" id="mail" placeholder="email@example.com" required> <br>
+            <label for="password" style="color:#ffd602 ;">Mot de passe:</label>
+            <input type="password" name="password" id="password" placeholder="••••••••" required minlength="8"><br>
+            <input type="submit" name="connecter" value="se connecter">
+            
+        </fieldset>
+   </div>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            font-family: sans-serif;
+            overflow-x: hidden;
+        }
+        .texte {
+            color: #003087;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 20px;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between; 
+            padding: 10px 30px;
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .main-layout {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 80vh;
+            gap: 40px;
+        }
+
+        .hero {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .gbouton {
+            display: flex;
+            gap: 10px;
+        }
+
+        .bouton {
+            padding: 10px 20px;
+            background-color: #ffd602; 
+            color: white;             
+            text-decoration: none;    
+            border-radius: 5px;      
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .bouton:hover {
+            background-color: #FFC220; 
+        }
+
+        h1.reveal-text {
+            font-size: 3rem;
+            font-weight: bold;
+            margin: 0;
+            color: #003087;
+            display: flex; 
+            gap: 10px;    
+        }
+
+        .word {
+            display: inline-block;
+            transform: translateY(100%); 
+            opacity: 0;                   
+            animation: revealWord 0.8s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+        }
+
+        @keyframes revealWord {
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .word:nth-child(1) { animation-delay: 0.1s; }
+        .word:nth-child(2) { animation-delay: 0.2s; }
+        .word:nth-child(3) { animation-delay: 0.3s; }
+        .word:nth-child(4) { animation-delay: 0.4s; }
+
+
+        .slider-container {
+            width: 300px;
+            height: 300px;
+            overflow: hidden;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .slides {
+            display: flex;
+            width: 1200px;
+            animation: glissement 12s infinite ease-in-out;
+        }
+
+        .cadre-image {
+            width: 300px;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .cadre-image img {
+            max-width: 85%;
+            max-height: 85%;
+            object-fit: contain;
+        }
+
+        @keyframes glissement {
+            0%, 20%   { transform: translateX(0); }
+            25%, 45%  { transform: translateX(-300px); }
+            50%, 70%  { transform: translateX(-600px); }
+            75%, 95%  { transform: translateX(-900px); }
+            100%      { transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo_enam.png" style="width: 70px; " alt="Logo">
+        <h2 class="texte">Trouvez, Commandez, Payez</h2>
+        <img src="Untitled .png" style="width: 90px; " alt="Logo">
+    </header>
+
+
+    <main class="main-layout">
+        <section class="hero">
+            <h1 class="reveal-text">
+               <span class="word">Bienvenue</span>
+               <span class="word">sur</span>
+               <span class="word">notre</span>
+               <span class="word">plateforme</span>
+           </h1>
+           <div class="gbouton">
+               <a href="seconnecter.html" class="bouton">Se connecter</a>
+               <a href="inscription.html" class="bouton">S'inscrire</a>
+           </div>
+        </section>
+
+        <div class="slider-container">
+            <div class="slides">
+                <div class="cadre-image"><img src="Untitled (1).png" alt="Produit 1"></div>
+                <div class="cadre-image"><img src="Untitled (2).png" alt="Produit 2"></div>
+                <div class="cadre-image"><img src="Untitled (3).png" alt="Produit 3"></div>
+                <div class="cadre-image"><img src="Untitled (4).png" alt="Produit 4"></div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

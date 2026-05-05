@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interface ENAM</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #f5f7fa; 
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 30px;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .texte {
+            font-size: 1.5rem;
+            color: #003087;
+            margin: 0;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .gbouton {
+            display: flex;
+            flex-direction: column;
+            gap: 15px; 
+            width: 100%;
+            max-width: 350px;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        h2 { 
+            color: #003087; 
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .bouton {
+            width: 100%;
+            padding: 14px;
+            background-color: #ffd602;
+            color: #003087; 
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: bold;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+            border: 2px solid transparent;
+        }
+
+        .bouton:hover {
+            background-color: #ffffff;
+            border: 2px solid #ffd602;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 10px rgba(255,214,2,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo_enam.png" style="width: 70px;" alt="Logo">
+        <h2 class="texte">Trouvez, Commandez, Payez</h2>
+        <img src="Untitled .png" style="width: 90px;" alt="Logo">
+    </header>
+
+    <main>
+        <h2>Vous avez la possibilité de :</h2>
+        <div class="gbouton">
+            <a href="client.html" class="bouton">Gestion des clients</a>
+            <a href="article.html" class="bouton">Gestion des articles</a>
+            <a href="commande.html" class="bouton">Gestion des ventes</a>
+        </div>
+    </main>
+
+</body>
+</html>
